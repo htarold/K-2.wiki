@@ -1,10 +1,11 @@
 ## Description of K-2 recorder
 
 [[/images/k2-arc-assembly-a.jpg|Recorder opened up]]
+
 [[/images/k2-arc-assembly2-a.jpg|Showing batteries]]
 
 The above images show the recorder ready to be deployed (but for
-micro SD card).  The battery holder takes 3 "C alkaline" cells.
+micro SD card).  The battery holder takes 3 alkaline "C" cells.
 
 The recorder is to be deployed with the microphone pointing
 downwards, i.e. upside down with respect to the photos above.
@@ -35,7 +36,7 @@ messages in order to diagnose problems should they arise.  The
 cable is removed prior to deployment.
 
 ### External RTC
-The microcontroller's internal real time clock takes its time
+The microcontroller's internal real time clock (RTC) takes its time
 from the external RTC upon startup, if it is attached (as it is,
 shown above).  Otherwise the microcontroller will wait for you
 to set the date and time over the serial connection.
@@ -46,15 +47,18 @@ as the recorder is powered on.
 
 ### Microphone
 
-[[/images/k2-arc-mic2-a.jpg|I2S microphone]]
+[[/images/k2-arc-detail-mic2-a.jpg|I2S microphone]]
+
 A MEMS I2S digital microphone is used (an INMP441).
 
 [[/images/k2-arc-detail-mic-hdr2-a.jpg|I2S microphone header]]
+
 The microphone is plugged into this header, which is the left
 channel.  The right channel (the similar header to the right
 inthe photo) is not used in this implementation.
 
 [[/images/k2-arc-detail-mic-hdr-a.jpg|I2S microphone header]]
+
 Another view showing the correct microphone wiring.
 
 All wiring connectors carry a white paint mark showing
@@ -78,6 +82,7 @@ installed.  This will likely be the case if you're running Linux
 " target="_blank"><img src="http://img.youtube.com/vi/MM9Fj6bwHLk/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10"
 />install the driver</a>
+
 (Thanks, Sparkfun!).
 
 ### Install Putty or similar
@@ -96,25 +101,28 @@ Putty can be used for a number of different types of
 connections, here we are only concerned with *serial*
 connections (and not ssh which is the default or telnet or rlogin or...).
 This video shows 
+
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=Bi-152zjIqc&t=2m14s
-" target="_blank"><img src="http://img.youtube.com/vi/Bi-152zjIqc&t=2m14s/0.jpg" 
+" target="_blank"><img src="http://img.youtube.com/vi/Bi-152zjIqc/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10"
 />how to use putty</a>
 
 which you can stop at 3:15 (Thanks Lewis!).  You'll want to set
-the *Speed (baud)*to 57600 and *Flow control to None*, and use the com 
-port you found above as the *Serial line to connect to*. *Data
-bits* should be 8, *Stop bits* should be 1, and *Parity* should
+the *Speed (baud)* to 57600 and *Flow control* to None, and use the com 
+port you found above as the *Serial line to connect to*. The *Data
+bits* entry should be 8, *Stop bits* should be 1, and *Parity* should
 be None.
 
 ### Testing the serial connection
 With all the above done, connect up the serial line to the
 recorder.  Note the correct header and orientation:
+
 [[/images/k2-arc-detail-rtc-a.jpg|Serial header]]
 
 Then with putty already running, power on the recorder (best if
 the SD card is NOT inserted).  You should see the recorder's 4-second
-countdown, after which you can power it off again.
+countdown, after which you can power it off again.  You're now ready
+for the next step.
 
 ## Updating the firmware on the recorder
 
