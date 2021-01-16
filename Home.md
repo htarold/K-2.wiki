@@ -1,7 +1,7 @@
 ## Description of K-2 recorder
 
-[[images/k2-arc-assembly-a.jpg|"Recorder opened up"]]
-![Showing batteries](images/k2-arc-assembly2-a.jpg)"Showing batteries"
+[[/images/k2-arc-assembly-a.jpg|Recorder opened up]]
+[[/images/k2-arc-assembly2-a.jpg|Showing batteries]]
 
 The above images show the recorder ready to be deployed (but for
 micro SD card).  The battery holder takes 3 "C alkaline" cells.
@@ -16,7 +16,7 @@ This would be the most secure method of attachment.
 
 The recorder has 4 blind holes in its bottom:
 
-![Recorder bottom](/images/k2-arc-assembly-bottom-a.jpg)"Recorder bottom"
+[[/images/k2-arc-assembly-bottom-a.jpg|Recorder bottom]]
 
 ... that can be used to attach a mounting plate, which itself is
 then screwed to the tree/fencepost.  I don't recommend this,
@@ -26,7 +26,7 @@ drive the screws deeper than the depth of the holes (5mm).
 
 ### Finding your way around the K-2 electronics
 
-![Recorder electronics](/images/k2-arc-overall-a.jpg)"Recorder electronics"
+[[/images/k2-arc-overall-a.jpg|Recorder electronics]]
 
 ### Serial adapter and cable
 The serial connection lets you set the date and time on the recorder
@@ -46,15 +46,15 @@ as the recorder is powered on.
 
 ### Microphone
 
-![I2S microphone](/images/k2-arc-mic2-a.jpg)"I2S microphone"
+[[/images/k2-arc-mic2-a.jpg|I2S microphone]]
 A MEMS I2S digital microphone is used (an INMP441).
 
-![I2S microphone header](/images/k2-arc-detail-mic-hdr2-a.jpg)"I2S microphone header"
+[[/images/k2-arc-detail-mic-hdr2-a.jpg|I2S microphone header]]
 The microphone is plugged into this header, which is the left
 channel.  The right channel (the similar header to the right
 inthe photo) is not used in this implementation.
 
-![I2S microphone header](/images/k2-arc-detail-mic-hdr-a.jpg)"I2S microphone header"
+[[/images/k2-arc-detail-mic-hdr-a.jpg|I2S microphone header]]
 Another view showing the correct microphone wiring.
 
 All wiring connectors carry a white paint mark showing
@@ -96,8 +96,8 @@ Putty can be used for a number of different types of
 connections, here we are only concerned with *serial*
 connections (and not ssh which is the default or telnet or rlogin or...).
 This video shows 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=Bi-152zjIqcYOUTUBE_VIDEO_ID_HEREt=2m14s
-" target="_blank"><img src="http://img.youtube.com/vi/Bi-152zjIqcYOUTUBE_VIDEO_ID_HEREt=2m14s/0.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=Bi-152zjIqc&t=2m14s
+" target="_blank"><img src="http://img.youtube.com/vi/Bi-152zjIqc&t=2m14s/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10"
 />how to use putty</a>
 
@@ -110,7 +110,7 @@ be None.
 ### Testing the serial connection
 With all the above done, connect up the serial line to the
 recorder.  Note the correct header and orientation:
-![serial header](/images/k2-arc-detail-rtc-a.jpg)"Serial header"
+[[/images/k2-arc-detail-rtc-a.jpg|Serial header]]
 
 Then with putty already running, power on the recorder (best if
 the SD card is NOT inserted).  You should see the recorder's 4-second
@@ -144,6 +144,6 @@ the board if it is not already on, /then/ releasing the reset
 button (labelled NRST) first, followed by the boot0 button.  And then the
 programming sofware can be executed.
 
-![serial header](/images/k2-arc-detail-rtc-a.jpg)"Serial header"
+[[/images/k2-arc-detail-rtc-a.jpg|Serial header]]
 
 
