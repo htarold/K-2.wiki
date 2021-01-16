@@ -1,7 +1,7 @@
 ## Description of K-2 recorder
 
-![Recorder opened up](/images/k2-arc-assembly-a.jpg)"Recorder opened up"
-![Showing batteries](/images/k2-arc-assembly2-a.jpg)"Showing batteries"
+[[images/k2-arc-assembly-a.jpg|"Recorder opened up"]]
+![Showing batteries](images/k2-arc-assembly2-a.jpg)"Showing batteries"
 
 The above images show the recorder ready to be deployed (but for
 micro SD card).  The battery holder takes 3 "C alkaline" cells.
