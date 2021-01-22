@@ -124,6 +124,14 @@ the SD card is NOT inserted).  You should see the recorder's 4-second
 countdown, after which you can power it off again.  You're now ready
 for the next step.
 
+This video
+<a href="https://youtu.be/cTTnPkXUFbU" target="_blank"><img
+src="http://img.youtube.com/vi/cTTnPkXUFbU/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180"
+border="10"/></a> shows how to configure Putty to make the
+serial connection, and the boot messages as the recorder boots
+up and makes a recording.
+
 ## Updating the firmware on the recorder
 
 This is achieved over the serial connect (previously described),
