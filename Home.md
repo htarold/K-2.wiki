@@ -143,7 +143,8 @@ If you are running Windows, download and install either
 or
 [FLASHER-STM32](https://www.st.com/en/development-tools/flasher-stm32.html)
 from the microcontroller manufacturer (registration may be needed).
-The specific microcontroller model number is `STM32F401`.
+The specific microcontroller model number is `STM32F401` or
+`STM32F411`.
 
 If you are running Linux (Ubuntu etc.), then download and build
 [stm32flash](https://github.com/stm32duino/stm32flash/tree/master).

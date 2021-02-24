@@ -20,12 +20,13 @@
   source).
 
 At the present state of development, the board can function as a
-[regular ARU](Home.md).  GPS timing will come online early March
-2021.  After that, a primitive classifer will be added, so that
-only sounds that might be of interest are recorded.  The last stage
-is radio networking to provide real time notification of events
-of interest.  Your interest will help to determine the ETA on these
-last 2 stages.  Please contact me if you think we can work together.
+regular ARU as seen on the [[Home]] page.  GPS timing will come
+online early March 2021.  After that, a primitive classifer will be
+added, so that only sounds that might be of interest are recorded.
+The last stage is radio networking to provide real time notification
+of events of interest.  Your interest will help to determine the
+ETA on these last 2 stages.  Please contact me if you think we can
+work together.
 
 ## Bill of Materials
 (This list will eventually be fleshed out and detailed more completely.)
@@ -91,4 +92,4 @@ same deployment:
 
 ## Assembly
 More detailed assembly instructions will be added.  They will be
-similar to the instructions on the [home page](Home.md).
+similar to the instructions on the [[Home]] page.
