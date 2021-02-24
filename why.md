@@ -13,26 +13,32 @@
   own recorder, and customise it along the way.  I am betting that
   conservationists, being pretty handy folk, will have no
   trouble with this.
-- Flexibility.  K-2 can record in stereo or mono.
+- Flexibility.  K-2 can record in stereo or mono up to 48kHz.
   It can also take a GPS module for timing and positioning.
   When multiple such units are deployed, call localisation can be
   computed based on time and direction of arrival (of the sound
   source).
 
-At the present state of development, the board can function as a
+At the present stage of development, the board can function as a
 regular ARU as seen on the [[Home]] page.  GPS timing will come
 online early March 2021.  After that, a primitive classifer will be
 added, so that only sounds that might be of interest are recorded.
 The last stage is radio networking to provide real time notification
 of events of interest.  Your interest will help to determine the
-ETA on these last 2 stages.  Please contact me if you think we can
-work together.
+ETA on these last 2 stages.  Please contact me htarold@gmail.com if
+you think we can work together or if you have ideas.
 
 ## Bill of Materials
-(This list will eventually be fleshed out and detailed more completely.)
-Assembling some of these parts (like connectors) require simple
-soldering (no SMD work).  Other parts are
-electronic modules that are connected with jumper cables (bought).
+This list will eventually be fleshed out and detailed more
+completely.  At the moment the intent of this list is to provide
+an idea of what-all you will need to put together a K-2
+recorder, and the effort involved.  See also the [[Home]] page
+for a current example.
+
+Assembling some of these parts (like connectors) will require simple
+soldering (but no SMD work).  Other parts are
+electronic modules that are connected with standard purchased
+jumper cables.
 The enclosure will require mechanical work, such as drilling and
 fitting parts.
 
@@ -62,7 +68,9 @@ and do not indicate required quantity.
 
 ### Microphone (digital, I2S)
 You can choose to use digital/I2S mic(s) or electret mics or both in the
-same deployment:
+same deployment.  Digital mics are manufactured to a specified
+sensitivity, so they are useful for such work as population
+density.
 
 1. [Digital microphone module](https://www.aliexpress.com/item/4000045517597.html)
 1. [Jumper cables (male-to-female) to connect I2S microphones, 20cm](https://www.aliexpress.com/item/4000578173872.html)
@@ -70,18 +78,27 @@ same deployment:
 1. Wind screen
 
 ### Electret microphone
+Electrets are cheap and robust.  However the analogue signal path
+is more prone to distortion and noise, and is digitised to
+12 bits.  Electrets are suitable for detection/classification
+work.  Only a single channel is provided.
+
 1. [Electret microphone element](https://www.aliexpress.com/item/32829367220.html)
 1. [JST cable for electret mic](https://www.aliexpress.com/item/32981048162.html)
 1. [Cable gland](https://www.aliexpress.com/item/32866576645.html)
 1. Wind screen
 
-### Piezo pickup (untested)
-1. Hm.
+### Piezo pickup
+Basically, a hydrophone.  This takes the place of the electret on
+the board, and uses largely the same signal path and preamp so it
+will have much the same pros and cons.  A few solder jumpers will
+need to be set on the board to select this option.  Unfortunately I
+don't have a hydrophone nor the facilities to test one.
 
 ### Optional weather module, for environmental parameters:
 1. [BME280 weather module](https://www.aliexpress.com/item/32809267220.html)
 1. [Jumper cables (female-to-female) for BME280 10cm](https://www.aliexpress.com/item/4000578173872.html)
-1. [Dupont connector hoods for iBLE280, 1x5 way](https://www.aliexpress.com/item/33035707563.html)
+1. [Dupont connector hoods for BME280, 1x5 way](https://www.aliexpress.com/item/33035707563.html)
 
 ### Optional GPS module for timing, positioning:
 1. [GPS receiver module](https://www.aliexpress.com/item/32809267220.html)
