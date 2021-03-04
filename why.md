@@ -48,11 +48,11 @@ and do not indicate required quantity.
 
 ### Parts for a basic recorder
 
-1. K-2 board, partially assembled (all SMD components) (~USD25)
+1. K-2 board, partially assembled (all SMD components) (~USD33)
 1. [1x40 male header strip for K-2 board](https://www.aliexpress.com/item/32651418137.html)
 1. [2x40 male header strip for K-2 board (I2S mics)](https://www.aliexpress.com/item/32856568534.html)
 1. [1x20 female header strip for K-2 board](https://www.aliexpress.com/item/32664089632.html)
-1. [STM32F411 or 401 "Black Pill" stamp module](https://www.aliexpress.com/item/4000068998794.html)
+1. [STM32F401 "Black Pill" stamp module](https://www.aliexpress.com/item/4000068998794.html)
 1. [DS3231 Real time clock module (optional)](https://www.aliexpress.com/item/32926218803.html)
 1. [Weatherproof enclosure](https://www.aliexpress.com/item/1005001451074177.html)
 1. [Battery holder (3 cell AA/C/D alkaline)](https://www.aliexpress.com/item/4000084103647.html)

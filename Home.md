@@ -134,17 +134,20 @@ up and makes a recording.
 
 ## Updating the firmware on the recorder
 
-This is achieved over the serial connect (previously described),
-but you will also need a programming software on your computer
+This is achieved over the serial connection (previously described),
+but you will also need programming software on your computer
 to upload the new firmware.
 
-If you are running Windows, download and install either
-[STSW-STLINK004](https://www.st.com/en/development-tools/stsw-link004.html)
-or
+If you are running Windows, download and install
 [FLASHER-STM32](https://www.st.com/en/development-tools/flasher-stm32.html)
-from the microcontroller manufacturer (registration may be needed).
-The specific microcontroller model number is `STM32F401` or
-`STM32F411`.
+from the microcontroller manufacturer (registration may
+be needed).  The specific microcontroller model number is `STM32F401`.
+`FLASHER-STM32` uses the
+same USB-serial adapter (CH340 or equivalent) you use to talk to
+the recorder, so you don't need to buy extra hardware.
+
+This [video](https://www.youtube.com/watch?v=VDNJUsWvI0o)
+(thanks Raul!) is a quick demo on using `FLASHER-STM32`.
 
 If you are running Linux (Ubuntu etc.), then download and build
 [stm32flash](https://github.com/stm32duino/stm32flash/tree/master).
@@ -154,13 +157,14 @@ $ stm32flash -w firmware.bin /dev/ttyUSB0
 ```
 to upload `firmware.bin` via serial port `/dev/ttyUSB0`.
 
-In all cases, the microcontroller must be booted into the correct
-mode to accept the new firmware image.  This is done by pressing
-and holding down the reset and boot0 buttons, then powering on
-the board if it is not already on, /then/ releasing the reset
-button (labelled NRST) first, followed by the boot0 button.  And then the
-programming sofware can be executed.
+### Getting into boot mode
+Whether using `stm32flash` or `FLASHER-STM32` the microcontroller must
+be booted into the correct mode to accept the new firmware image.
+This is done by pressing and holding down the reset and boot0
+buttons, then powering on the board if it is not already on, /then/
+releasing the reset button (labelled NRST) first, followed by the
+boot0 button.  And then the programming sofware can be executed.
+You'll need to exit `putty` beforehand (if it was running).
 
 [[/images/k2-arc-detail-rtc-a.jpg|Serial header]]
-
 
